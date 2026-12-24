@@ -1,0 +1,7 @@
+# Python 3.8 compatible pins (the manuscript's main numbers were obtained with these families of versions)
+numpy>=1.24,<1.25
+pandas>=2.0,<2.1
+scipy>=1.10,<1.11
+scikit-learn>=1.3,<1.4
+matplotlib>=3.7,<3.8
+lightgbm>=4.0
